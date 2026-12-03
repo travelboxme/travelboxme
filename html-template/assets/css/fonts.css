@@ -1,0 +1,69 @@
+/* Cormorant Garamond */
+
+@font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('../webfonts/Cormorant_Garamond/CormorantGaramond-Medium.woff2') format('woff2'),
+        url('../webfonts/Cormorant_Garamond/CormorantGaramond-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('../webfonts/Cormorant_Garamond/CormorantGaramond-SemiBold.woff2') format('woff2'),
+        url('../webfonts/Cormorant_Garamond/CormorantGaramond-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Cormorant */
+
+@font-face {
+    font-family: 'Cormorant';
+    src: url('../webfonts/Cormorant/Cormorant-Medium.woff2') format('woff2'),
+        url('../webfonts/Cormorant/Cormorant-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Cormorant';
+    src: url('../webfonts/Cormorant/Cormorant-SemiBold.woff2') format('woff2'),
+        url('../webfonts/Cormorant/Cormorant-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Manrope */
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('../webfonts/Manrope/Manrope-Regular.woff2') format('woff2'),
+        url('../webfonts/Manrope/Manrope-Regular.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('../webfonts/Manrope/Manrope-Medium.woff2') format('woff2'),
+        url('../webfonts/Manrope/Manrope-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Manrope';
+    src: url('../webfonts/Manrope/Manrope-SemiBold.woff2') format('woff2'),
+        url('../webfonts/Manrope/Manrope-SemiBold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
